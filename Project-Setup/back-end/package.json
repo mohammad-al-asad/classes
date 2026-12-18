@@ -8,7 +8,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && nodemon --watch src -e ts --exec \"tsc && node ./dist/server.js\""
+    "dev": "node initiate && nodemon --watch src -e ts --exec \"tsc && node ./dist/server.js\""
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
